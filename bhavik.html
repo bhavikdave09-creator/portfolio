@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhavik Dave | Global Product Lead — Profile</title>
+  <style>
+    :root{
+      --bg:#f5f8ff;
+      --card:#ffffff;
+      --text:#0b1220;
+      --muted:#445466;
+
+      /* Novo-style palette */
+      --brand:#001965;     /* deep Novo blue */
+      --brand2:#0b76c3;    /* supportive blue */
+      --line: rgba(0,25,100,.16);
+
+      --shadow: 0 10px 30px rgba(0,25,100,.08);
+      --radius: 16px;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Helvetica Neue", sans-serif;
+      background: linear-gradient(180deg, var(--bg), #fff 55%);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    a{ color:inherit; }
+    :focus-visible{ outline: 3px solid rgba(11,118,195,.35); outline-offset:2px; }
+
+    .container{ max-width:1120px; margin:0 auto; padding:0 18px; }
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(245,248,255,.88);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:12px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px; min-width:240px;
+    }
+    .brand-badge{
+      width:38px; height:38px; border-radius:14px;
+      background: radial-gradient(circle at 30% 30%, rgba(43,182,255,.95), var(--brand));
+      box-shadow: var(--shadow);
+      flex:0 0 auto;
+    }
+    .brand h1{
+      margin:0;
+      font-size:14px;
+      font-weight:1000;
+      letter-spacing:.2px;
+    }
+    .brand .sub{
+      margin-top:2px;
+      color:var(--muted);
+      font-weight:850;
+      font-size:12px;
+    }
+
+    nav{ display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px; }
+    nav a{
+      text-decoration:none;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid transparent;
+      color: var(--muted);
+      font-weight:900;
+      font-size:13px;
+      transition:.15s ease;
+      white-space:nowrap;
+    }
+    nav a:hover{ border-color: var(--line); color: var(--text); }
+    nav a.active{
+      background: rgba(0,25,100,.06);
+      border-color: rgba(0,25,100,.28);
+      color: var(--brand);
+    }
+
+    /* Layout */
+    .page-grid{
+      display:grid;
+      grid-template-columns: 1fr 340px;
+      gap:16px;
+      padding:22px 0 58px;
+      align-items:start;
+    }
+    @media (max-width: 980px){
+      .page-grid{ grid-template-columns: 1fr; }
+    }
+
+    .card{
+      background: var(--card);
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    /* Main */
+    main{ min-width:0; }
+
+    .hero{
+      padding:18px 18px 12px;
+    }
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:7px 12px;
+      border-radius:999px;
+      border:1px solid rgba(0,25,100,.16);
+      background: rgba(0,25,100,.04);
+      color: var(--brand);
+      font-weight:1000;
+      font-size:13px;
+      margin-bottom:12px;
+    }
+    .hero h2{
+      margin:0 0 10px;
+      font-size:30px;
+      letter-spacing:-.6px;
+      line-height:1.15;
+    }
+    .top-writeup{
+      margin:0 0 12px;
+      color:var(--muted);
+      font-weight:720;
+      font-size:15px;
+      max-width: 78ch;
+    }
+    .top-writeup strong{
+      color:var(--text);
+      font-weight:1100;
+    }
+
+    .hero-pills{
+      display:flex; flex-wrap:wrap; gap:10px;
+      padding-bottom:4px;
+    }
+    .pill{
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:10px 12px;
+      background:#fff;
+      font-weight:950;
+      color: var(--muted);
+      font-size:13px;
+    }
+    .pill b{ color:var(--text); font-weight:1100; }
+
+    section{ margin-top:16px; }
+
+    .section-title{
+      padding:0 18px;
+      margin:16px 0 0;
+    }
+    .section-title h3{
+      margin:0;
+      font-size:18px;
+      font-weight:1100;
+    }
+    .section-title p{
+      margin:6px 0 0;
+      color:var(--muted);
+      font-weight:850;
+      font-size:13px;
+    }
+    .content-pad{ padding:0 18px 18px; }
+
+    /* ATS-like bullets */
+    ul{ margin:0; padding-left:18px; }
+    li{
+      margin:7px 0;
+      color:var(--muted);
+      font-weight:650;
+      font-size:13px;
+    }
+
+    /* Timeline */
+    .timeline{
+      display:grid;
+      gap:12px;
+      margin-top:12px;
+    }
+    .t-item{
+      padding:16px;
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      background:#fff;
+      display:grid;
+      grid-template-columns: 190px 1fr;
+      gap:14px;
+      align-items:start;
+    }
+    @media (max-width: 900px){
+      .t-item{ grid-template-columns: 1fr; }
+    }
+    .t-period{
+      color:var(--brand);
+      font-weight:1100;
+      font-size:13px;
+      letter-spacing:.2px;
+    }
+    .t-role{
+      margin:0 0 6px;
+      font-weight:1100;
+      font-size:14px;
+    }
+    .t-org{
+      margin:0 0 10px;
+      color:var(--muted);
+      font-weight:850;
+      font-size:13px;
+    }
+
+    /* Accordion */
+    .accordion{
+      display:grid;
+      gap:12px;
+      margin-top:12px;
+    }
+    .acc-item{
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      overflow:hidden;
+      background:#fff;
+    }
+    .acc-btn{
+      width:100%;
+      border:0;
+      background:transparent;
+      cursor:pointer;
+      padding:16px;
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:12px;
+      text-align:left;
+      font-weight:1100;
+      color:var(--text);
+    }
+    .acc-main{
+      min-width:0;
+    }
+    .acc-title{
+      font-size:14px;
+      font-weight:1100;
+      margin:0;
+    }
+    .acc-sub{
+      margin-top:4px;
+      color:var(--muted);
+      font-weight:900;
+      font-size:13px;
+    }
+    .acc-body{
+      padding:0 16px 16px;
+      display:none;
+      color:var(--muted);
+      font-size:13px;
+      font-weight:650;
+      line-height:1.7;
+    }
+    .acc-item.open .acc-body{ display:block; }
+    .chev{
+      width:12px; height:12px;
+      border-right:2px solid var(--brand);
+      border-bottom:2px solid var(--brand);
+      transform: rotate(45deg);
+      transition:.2s ease;
+      margin-top:6px;
+      flex:0 0 auto;
+    }
+    .acc-item.open .chev{ transform: rotate(-135deg); margin-top:10px; }
+
+    /* Awards */
+    .grid-3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+      margin-top:10px;
+      padding:0 18px 18px;
+    }
+    @media (max-width: 980px){
+      .grid-3{ grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 620px){
+      .grid-3{ grid-template-columns: 1fr; }
+    }
+    .award{
+      padding:16px;
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      background:#fff;
+    }
+    .award .year{
+      color:var(--brand);
+      font-weight:1100;
+      font-size:13px;
+    }
+    .award h4{
+      margin:6px 0 6px;
+      font-size:14px;
+      font-weight:1100;
+    }
+    .award p{
+      margin:0;
+      color:var(--muted);
+      font-size:13px;
+      font-weight:650;
+      line-height:1.55;
+    }
+
+    /* Skills chips */
+    .skills-wrap{
+      padding:0 18px 18px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+    }
+    .chip{
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background:#fff;
+      color:var(--muted);
+      font-weight:1000;
+      font-size:12px;
+    }
+
+    /* Education */
+    .edu-grid{ padding:0 18px 18px; }
+    .edu-grid .t-item{ margin-top:12px; }
+
+    /* Sidebar (Contact) */
+    aside.side-card{
+      position:sticky;
+      top:86px;
+      padding:16px;
+    }
+    @media (max-width: 980px){
+      aside.side-card{ position:relative; top:auto; }
+    }
+    .side-title{
+      font-weight:1100;
+      font-size:16px;
+      margin-bottom:10px;
+      color:var(--text);
+    }
+    .side-block{
+      margin:8px 0;
+      color:var(--muted);
+      font-weight:850;
+      font-size:13px;
+      word-break:break-word;
+    }
+    .side-block a{
+      color: var(--brand2);
+      text-decoration:none;
+      font-weight:1000;
+    }
+    .side-divider{
+      height:1px;
+      background: var(--line);
+      margin:14px 0;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:12px 12px;
+      border-radius: 12px;
+      border:1px solid rgba(0,25,100,.26);
+      background: linear-gradient(135deg, rgba(0,25,100,.10), rgba(11,118,195,.06));
+      color: var(--brand);
+      font-weight:1100;
+      font-size:14px;
+      text-decoration:none;
+      white-space:nowrap;
+      width:100%;
+    }
+    .btn.secondary{
+      background:#fff;
+      border-color: var(--line);
+      color: var(--text);
+      font-weight:950;
+    }
+    .side-btns{ display:grid; gap:10px; margin-top:12px; }
+    .side-keywords{
+      display:flex; flex-wrap:wrap; gap:8px;
+      margin-top:10px;
+      padding-bottom:4px;
+    }
+
+    footer{
+      padding:20px 0 46px;
+      color:var(--muted);
+      font-size:13px;
+      font-weight:800;
+    }
+
+    /* Reduce clutter on print */
+    @media print{
+      header, nav, footer{ display:none !important; }
+      .page-grid{ grid-template-columns: 1fr; }
+      aside.side-card{ position:static; }
+      .card{ box-shadow:none; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <div>
+          <h1>Bhavik Dave</h1>
+          <div class="sub">Global Product Lead · Diabetes & Launch Planning</div>
+        </div>
+      </div>
+
+      <nav aria-label="Profile navigation">
+        <a href="#summary" data-nav="summary">Overview</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#awards" data-nav="awards">Awards</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#education" data-nav="education">Education</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-grid">
+      <!-- MAIN -->
+      <main>
+        <!-- HERO + TOP WRITE-UP (3–4 lines) -->
+        <div class="card hero" id="summary">
+          <div class="kicker">Stockholm-ready · Valid Swedish residence permit</div>
+
+          <h2>Global commercial strategy & launch planning leader</h2>
+
+          <p class="top-writeup">
+            Recruiter-ready profile for healthcare commercialization roles across <strong>diabetes</strong> and <strong>pain</strong>.
+            10+ years driving <strong>pre-launch</strong> and <strong>launch excellence</strong>, <strong>GTM strategy</strong>, and <strong>market analytics</strong>.
+            Currently leading global pipeline commercialization strategy for <strong>CagriSema</strong> (T2D) and global rollout planning. [1][2]
+          </p>
+
+          <div class="hero-pills" aria-label="Key focus areas">
+            <div class="pill"><b>Launch</b> LAP planning · playbooks · scenarios</div>
+            <div class="pill"><b>Markets</b> segmentation · opportunity sizing · competitive intelligence</div>
+            <div class="pill"><b>Execution</b> cross-functional global leadership</div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+          <div class="card">
+            <div class="section-title">
+              <h3>Experience</h3>
+              <p>Global + affiliate experience across Novo Nordisk and Janssen (J&J). [1][2]</p>
+            </div>
+
+            <div class="content-pad">
+              <div class="timeline">
+                <article class="t-item">
+                  <div class="t-period">Aug 2025 – Present</div>
+                  <div>
+                    <p class="t-role">Senior Global Product Lead — CagriSema & pipeline T2D</p>
+                    <p class="t-org">Novo Nordisk Global Business Services · Bangalore</p>
+                    <ul>
+                      <li>Led global commercial strategy: opportunity sizing, market segmentation, and HCP/patient insights synthesis. [1]</li>
+                      <li>Managed drivers & barriers workstream to shape positioning and inform global brand direction. [1]</li>
+                      <li>Prioritized growth opportunities by evaluating market dynamics and feeding brand strategy frameworks. [1]</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article class="t-item">
+                  <div class="t-period">Aug 2023 – Jul 2025</div>
+                  <div>
+                    <p class="t-role">Global Project Lead — Once Weekly Insulins (IcoSema)</p>
+                    <p class="t-org">Novo Nordisk Global Business Services · Bangalore</p>
+                    <ul>
+                      <li>Owned end-to-end pre-launch planning: opportunity sizing, competitive landscape, and segmentation across key launch markets. [1]</li>
+                      <li>Rebuilt the aspiration case to strengthen long-term commercial valuation and launch planning. [1]</li>
+                      <li>Developed global GTM strategy and Launch Action Plan (LAP) planning with global stakeholders. [1]</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article class="t-item">
+                  <div class="t-period">Sep 2018 – Jul 2023</div>
+                  <div>
+                    <p class="t-role">Senior Product Manager — Anti-Diabetic portfolio (marketing)</p>
+                    <p class="t-org">Novo Nordisk India Affiliate · Bangalore</p>
+                    <ul>
+                      <li>Managed NovoMix® and Ryzodeg® brand strategies; drove Ryzodeg® to #1 within MI+NGI segment. [1][2]</li>
+                      <li>Led Ryzodeg® price reduction initiative (2020) to accelerate growth and capture market share. [1][2]</li>
+                      <li>Led IMPACT India: The 1000-Day Challenge; recognized with VP & GM award. [1][2]</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article class="t-item">
+                  <div class="t-period">Nov 2017 – Sep 2018</div>
+                  <div>
+                    <p class="t-role">Senior Product Manager — Pain portfolio</p>
+                    <p class="t-org">Janssen (Johnson & Johnson) · Mumbai</p>
+                    <ul>
+                      <li>Managed Ultracet® (India’s #1 oral analgesic brand) and formulated marketing strategy. [2]</li>
+                      <li>Launched a Power BI analytics sales dashboard; managed a third-party contract field force of 25 people. [2]</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article class="t-item">
+                  <div class="t-period">Jul 2015 – Aug 2017</div>
+                  <div>
+                    <p class="t-role">Key Account Manager — Institutional business (Market Access)</p>
+                    <p class="t-org">Janssen (Johnson & Johnson) · Mumbai</p>
+                    <ul>
+                      <li>Managed institutional key accounts across Western India; analyzed opportunity gaps and demographic drivers. [2]</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS (Integrated IcoSema; no separate IcoSema segment) -->
+        <section id="projects">
+          <div class="card">
+            <div class="section-title">
+              <h3>Selected projects (integrated)</h3>
+              <p>IcoSema work is integrated here—no separate IcoSema segment. [1][3][6]</p>
+            </div>
+
+            <div class="content-pad">
+              <div class="accordion" aria-label="Projects accordion">
+                <!-- 1 -->
+                <div class="acc-item open">
+                  <button class="acc-btn" type="button" aria-expanded="true">
+                    <div class="acc-main">
+                      <div class="acc-title">Commercial strategy & GTM</div>
+                      <div class="acc-sub">Opportunity sizing · segmentation · GTM playbooks</div>
+                    </div>
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <div class="acc-body" style="display:block">
+                    <ul>
+                      <li>IcoSema opportunity sizing w.r.t. once-weekly portfolio. [3]</li>
+                      <li>IcoSema aspiration case and commercial inputs to LTF. [3]</li>
+                      <li>IcoSema GTM strategy including market archetyping and segmentation. [3]</li>
+                      <li>IcoSema market research insights to guide segmentation. [3]</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false">
+                    <div class="acc-main">
+                      <div class="acc-title">Launch planning & LAP</div>
+                      <div class="acc-sub">Roll-out · LAP templates · demand scenarios</div>
+                    </div>
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <div class="acc-body">
+                    <ul>
+                      <li>IcoSema launch roll-out and LAP planning (commercial guidance + LAP templates). [3][6]</li>
+                      <li>Demand scenario planning and SDComm allocation. [3]</li>
+                      <li>Affiliate planning and LEA management. [3]</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false">
+                    <div class="acc-main">
+                      <div class="acc-title">Launch office & governance support</div>
+                      <div class="acc-sub">LCG coordination · launch sequencing · supply allocation</div>
+                    </div>
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <div class="acc-body">
+                    <ul>
+                      <li>IcoSema LCG (Launch Co-ordination Group): launch office and commercial representation; supply allocation coordination. [6]</li>
+                      <li>IcoSema launch sequencing: case for markets beyond top-7 from commercial perspective. [6]</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false">
+                    <div class="acc-main">
+                      <div class="acc-title">Decision support & analytics</div>
+                      <div class="acc-sub">Action analytics reporting support</div>
+                    </div>
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <div class="acc-body">
+                    <ul>
+                      <li>Supported creation of Action Analytics report (September edition) capturing market-specific insights and performance. [6]</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABOUT (Accordion only) -->
+        <section id="about">
+          <div class="card">
+            <div class="section-title">
+              <h3>About</h3>
+              <p>Clear recruiter framing aligned to your “inside-out” messaging. [6]</p>
+            </div>
+
+            <div class="content-pad">
+              <div class="accordion" aria-label="About accordion">
+                <div class="acc-item open">
+                  <button class="acc-btn" type="button" aria-expanded="true">
+                    <div class="acc-main">
+                      <div class="acc-title">What motivates you</div>
+                      <div class="acc-sub">Learning · collaboration · execution impact</div>
+                    </div>
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <div class="acc-body" style="display:block">
+                    You’re energized by learning, growth, and creating impact through commercialization and collaboration—while helping teams succeed and spread learnings. [6]
+                  </div>
+                </div>
+
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false">
+                    <div class="acc-main">
+                      <div class="acc-title">Short-term goal</div>
+                      <div class="acc-sub">Grow as an IC in key markets</div>
+                    </div>
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <div class="acc-body">
+                    Grow as an individual contributor within the commercial function—expanding expertise in key markets and newer therapy areas for commercialization of newer assets. [6]
+                  </div>
+                </div>
+
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false">
+                    <div class="acc-main">
+                      <div class="acc-title">Desired personal brand</div>
+                      <div class="acc-sub">Launch planning + therapy/market knowledge</div>
+                    </div>
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <div class="acc-body">
+                    Position as a commercial professional specialized in launch planning and deep knowledge of therapy areas and markets to drive successful commercialization. [6]
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- AWARDS -->
+        <section id="awards">
+          <div class="card">
+            <div class="section-title">
+              <h3>Awards & recognition</h3>
+              <p>Highlights from your CV. [1][2]</p>
+            </div>
+
+            <div class="grid-3" aria-label="Awards list">
+              <div class="award">
+                <div class="year">2024</div>
+                <h4>People’s Choice Award</h4>
+                <p>Recognized for reflecting the enterprise mindset in driving project execution. [1][2]</p>
+              </div>
+              <div class="award">
+                <div class="year">2023</div>
+                <h4>Inspire Award</h4>
+                <p>Recognized for going above and beyond and inspiring the team. [1][2]</p>
+              </div>
+              <div class="award">
+                <div class="year">2023</div>
+                <h4>Value Award</h4>
+                <p>Recognized for upholding values and demonstrating Novo Nordisk values at work. [1][2]</p>
+              </div>
+              <div class="award">
+                <div class="year">2019</div>
+                <h4>VP & GM Award</h4>
+                <p>Exceptional leadership on IMPACT India (1000-day challenge). [1][2]</p>
+              </div>
+              <div class="award" style="grid-column: span 2;">
+                <div class="year">2017</div>
+                <h4>Top Achiever — Winners’ Club (J&amp;J)</h4>
+                <p>Awarded for extraordinary sales achievement at Johnson &amp; Johnson. [1][2]</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+          <div class="card">
+            <div class="section-title">
+              <h3>Skills</h3>
+              <p>Recruiter keywords for fast scanning. [2]</p>
+            </div>
+
+            <div class="skills-wrap" aria-label="Skills list">
+              <div class="chip">Global GTM Strategy</div>
+              <div class="chip">Pre-Launch &amp; Launch Excellence</div>
+              <div class="chip">Launch Action Plan (LAP)</div>
+              <div class="chip">Market Segmentation &amp; Sizing</div>
+              <div class="chip">Opportunity Sizing</div>
+              <div class="chip">Competitive Intelligence</div>
+              <div class="chip">Brand &amp; Portfolio Management</div>
+              <div class="chip">Commercial Analytics (Power BI)</div>
+              <div class="chip">Cross-Functional Stakeholder Leadership</div>
+              <div class="chip">P&amp;L Ownership</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education">
+          <div class="card">
+            <div class="section-title">
+              <h3>Education</h3>
+              <p>From your CV. [1][2]</p>
+            </div>
+
+            <div class="edu-grid">
+              <article class="t-item" style="grid-template-columns: 190px 1fr;">
+                <div class="t-period">2012 – 2014</div>
+                <div>
+                  <p class="t-role">MBA — Symbiosis Centre for Management &amp; HRD</p>
+                  <p class="t-org">Symbiosis International University</p>
+                </div>
+              </article>
+
+              <article class="t-item" style="grid-template-columns: 190px 1fr;">
+                <div class="t-period">2008 – 2012</div>
+                <div>
+                  <p class="t-role">B.Pharm — Atmiya Institute of Pharmacy</p>
+                  <p class="t-org">Gujarat Technological University</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- SIDEBAR CONTACT -->
+      <aside class="card side-card" id="contact" aria-label="Contact sidebar">
+        <div class="side-title">Contact</div>
+
+        <div class="side-block" style="margin-top:0; font-size:14px; color:var(--text); font-weight:1100;">
+          Bhavik Dave
+        </div>
+
+        <div class="side-block">
+          Phone:
+          <a href="tel:+46702270079">+46 70-227 00 79</a>
+        </div>
+
+        <div class="side-block">
+          Email:
+          <a href="mailto:bhavikdave1491@gmail.com">bhavikdave1491@gmail.com</a>
+        </div>
+
+        <div class="side-block">
+          LinkedIn:
+          <a href="https://www.linkedin.com/in/bhavik-dave09" target="_blank" rel="noopener">Bhavik Dave | LinkedIn</a>
+        </div>
+
+        <div class="side-divider"></div>
+
+        <div class="side-btns">
+          <!-- Option 1: relative link; place PDF in the same folder as this HTML -->
+          <a class="btn secondary" href="Bhavik_Dave_CV.pdf" download>Download CV</a>
+          <a class="btn" href="#projects">View Selected Projects</a>
+        </div>
+
+        <div class="side-divider"></div>
+
+        <div style="font-weight:1100; color:var(--text); margin-bottom:8px;">Quick keywords</div>
+        <div class="side-keywords" aria-label="Quick keywords">
+          <div class="chip">Launch planning</div>
+          <div class="chip">GTM playbooks</div>
+          <div class="chip">Market sizing</div>
+          <div class="chip">Segmentation</div>
+          <div class="chip">HCP/patient insights</div>
+          <div class="chip">GBS coordination</div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <footer class="container">
+    © <span id="year"></span> Bhavik Dave · Interactive ATS-style profile (Accordion + integrated projects)
+  </footer>
+
+  <script>
+    // Active nav highlighting
+    const navLinks = Array.from(document.querySelectorAll('a[data-nav]'));
+    const sections = navLinks
+      .map(a => document.querySelector('#' + a.getAttribute('data-nav')))
+      .filter(Boolean);
+
+    function setActiveNav(){
+      const y = window.scrollY + 160;
+      let currentId = sections[0]?.id || '';
+      for(const s of sections){
+        if(s.offsetTop <= y) currentId = s.id;
+      }
+      navLinks.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('data-nav') === currentId);
+      });
+    }
+    window.addEventListener('scroll', setActiveNav, { passive:true });
+    setActiveNav();
+
+    // Smooth scroll for hash links
+    document.querySelectorAll('a[href^="#"]').forEach(link=>{
+      link.addEventListener('click', (e)=>{
+        const id = link.getAttribute('href');
+        const el = document.querySelector(id);
+        if(!el) return;
+        e.preventDefault();
+        el.scrollIntoView({behavior:'smooth', block:'start'});
+        history.pushState(null, '', id);
+      });
+    });
+
+    // Accordion behavior:
+    // - Only one item open per accordion block (About accordion / Projects accordion)
+    const accBlocks = Array.from(document.querySelectorAll('.accordion'));
+
+    accBlocks.forEach(block=>{
+      const items = Array.from(block.querySelectorAll('.acc-item'));
+      const buttons = Array.from(block.querySelectorAll('.acc-btn'));
+
+      buttons.forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+          const item = btn.closest('.acc-item');
+          if(!item) return;
+
+          const isOpen = item.classList.contains('open');
+
+          // close siblings
+          items.forEach(x=> x.classList.remove('open'));
+
+          // open if it was previously closed
+          if(!isOpen){
+            item.classList.add('open');
+          }
+
+          // sync aria-expanded states
+          items.forEach(x=>{
+            const b = x.querySelector('.acc-btn');
+            if(b) b.setAttribute('aria-expanded', x.classList.contains('open') ? 'true' : 'false');
+          });
+        });
+      });
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
